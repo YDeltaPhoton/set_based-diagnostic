@@ -1,0 +1,3 @@
+# Research notes
+UC1: exists (P',A') in D with P' subset P and A' subset A. Unknown is not absent.
+For k-of-n, a witness exists iff |P intersect T| >= k. For conjunction, compatible witnesses can be united because patient P and A are disjoint. Explicit enumeration can be exponential. Jaccard is intersection cardinality divided by union cardinality; distance is 1-J. MPJS follows the maximum of directed best-match aggregations. The distance matrix is not a binary symptom representation. Compare with AIDA-Path cosine aggregation; preserve original feature IDs.
