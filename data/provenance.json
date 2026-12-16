@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/YDeltaPhoton/AIDA-Path-test",
+  "commit": "1734c678460c10b2b81967158c8db32ab4d014c6",
+  "files": [
+    "schizophrenia.csv",
+    "schizophreniform_disorder.csv",
+    "speech_sound_disorder.csv",
+    "delusional_disorder.csv",
+    "schizoaffective_disorder.csv"
+  ]
+}
